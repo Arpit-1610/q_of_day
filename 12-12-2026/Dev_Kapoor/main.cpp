@@ -12,7 +12,9 @@ int main()
                         {3, 1, 2},
                         {4, 1, 2}});
     cout << to_string((m1*m2)(1,2)) << "\n";
-    cout << to_string(m1.det()) << "\n";
-    cout << m1.inverse()(3,2);
+    cout << to_string(m1.det()) << "\n\n";
+    m1.inverse().print();
+    cout << "\n";
+    m2.adjoint().print();
     return 0;
 }

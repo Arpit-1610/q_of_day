@@ -72,3 +72,7 @@ Header-only C++ matrix class (`float` storage, `1`-based element indexing via `o
 ### `operator()(int i, int j) const`
 - **Time:** $O(1)$.
 - **Space:** $O(1)$.
+
+### `print()(int i, int j) const`
+- **Time:** $O(n^2)$.
+- **Space:** $O(1)$.

@@ -6,6 +6,7 @@
 #include <string>
 #include <utility>
 #include <vector>
+#include <iostream>
 
 using namespace std;
 
@@ -251,6 +252,7 @@ public:
 
         return Matrix({n, n}, move(adj));
     }
+
     Matrix inverse() const
     {
         if (order[0] != order[1])
@@ -340,5 +342,27 @@ public:
             throw out_of_range("[ERROR] Matrix index (i, j) out of 1-based range");
         }
         return data[i - 1][j - 1];
+    }
+
+    void print() const
+    {
+        for (int i = 0; i < order[0]; i++)
+        {
+            cout << "[ ";
+            for (int j = 0; j < order[1]; j++)
+            {
+                float val = data[i][j];
+                if (val == 0.0f)
+                {
+                    val = 0.0f;
+                }
+                cout << val;
+                if (j + 1 < order[1])
+                {
+                    cout << " ";
+                }
+            }
+            cout << " ]\n";
+        }
     }
 };
